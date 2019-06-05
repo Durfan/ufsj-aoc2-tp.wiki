@@ -13,10 +13,10 @@ testar diferentes configurações dos seguintes parâmetros:
 1. No simulador, teremos uma memória de 16 kiB, também simulada, endereçada por palavra. Cada
 palavra tem 32 bits. Determine o tamanho apropriado dos endereços de memória, em bits.
 
-1. Implemente os algoritmos quicksort, selection sort, bubblesort para ordenar um vetor que tenha
-exatamente o tamanho da memória simulada, além do algoritmo de soma de vetores visto em sala de
-aula. Use este ´ultimo algoritmo para somar dois vetores que caibam na memória simulada, junto com
-o vetor resultado. Os índices dos vetores ser˜ao considerados como os endereços de memória acessados.
+1. Implemente os algoritmos _quicksort_, _selection sort_, _bubblesort_ para ordenar um vetor que tenha
+exatamente o tamanho da memória simulada, além do _algoritmo de soma de vetores_ visto em sala de
+aula. Use este último algoritmo para somar dois vetores que caibam na memória simulada, junto com
+o vetor resultado. Os índices dos vetores serão considerados como os endereços de memória acessados.
 
 1. Teste os algoritmos com pelo menos 10 combinações de parâmetros da cache e faça um relatório dos
 resultados. O relatório deve incluir:
