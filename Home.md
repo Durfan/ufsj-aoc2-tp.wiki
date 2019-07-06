@@ -1,4 +1,4 @@
-# Arquitetura e Organização de Computadores 2
+# AOCII - Arquitetura e Organização de Computadores 2
 ## Primeiro Trabalho Prático - 2019.1
 
 1. Implemente um simulador de cache (em qualquer linguagem, exceto linguagens esotéricas) que permita
